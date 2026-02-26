@@ -1,0 +1,133 @@
+Build a fully responsive, visually immersive artist website for a rapper named "Big Vader" (Instagram: @bigvader333). The site should feel like stepping onto an alien mothership — bold, loud, interactive, and dripping with personality. This site will be deployed on Netlify, so ensure the build output is compatible with Netlify deployment (static site or framework with proper build commands and output directory).
+
+THEME & AESTHETIC:
+
+Extraterrestrial / UFO / alien invasion theme throughout the entire site
+Primary color: slime green (#39FF14 or similar neon/slime green) used heavily for accents, glows, text highlights, and interactive elements
+Supporting palette: deep space black, dark purples, electric blue, neon magenta — all against dark backgrounds to make the slime green pop
+Alien-inspired design elements everywhere: UFO silhouettes, alien heads, tractor beams, stars/nebulas, crop circles, glitch effects, floating orbs, slime drips
+Typography should be bold, futuristic, and aggressive — think sci-fi display fonts mixed with street/urban style
+The overall vibe should feel like a rap artist who came from another planet to take over Earth
+
+
+DARK MODE / LIGHT MODE TOGGLE:
+
+Include a dark/light mode toggle using a clickable UFO icon placed somewhere visible on the page
+When you click the UFO, it switches between dark and light mode
+The UFO icon should have a small animation when toggling (spin, pulse, or beam effect)
+Persist the user's preference with localStorage
+
+Dark mode (default): Deep space blacks, dark purples, neon slime green pops hard against dark backgrounds. This is the primary experience.
+Light mode — IMPORTANT, must look GOOD:
+The light mode palette needs to be clean, modern, and visually appealing — not washed out or ugly. Follow these specific guidelines:
+
+Background: Don't use pure white — use a soft off-white or very light cool gray (like #F0F2F5 or #E8EAF0) so it's easy on the eyes
+Cards/containers: Clean white (#FFFFFF) with subtle soft shadows for depth — no harsh borders
+Primary accent (slime green): Darken the slime green slightly for light mode so it's readable and doesn't look washed out. Use something like #2ECC40 or #1DB954 instead of neon #39FF14, which looks terrible on light backgrounds
+Text: Dark charcoal (#1A1A2E or #2D2D3A) for body text — NOT pure black, and NOT neon green on white
+Secondary accents: Muted versions of the dark mode palette — soft purple tints, muted teals, cool grays — instead of harsh neon colors
+Section dividers/borders: Subtle light gray borders or soft gradients, not bright neon lines
+Buttons: Solid darker green backgrounds with white text, or outlined buttons with the darkened green — clean and clickable, not fluorescent
+Alien/UFO visual elements: Tone them down in light mode — softer opacity, muted glows instead of harsh neon. The glow effects that look amazing on dark backgrounds look cheap on light backgrounds, so reduce or swap them for subtle shadows or soft colored highlights
+Overall light mode vibe: Premium, clean, daytime version of the site — sleek and polished, not washed out neon. Dark mode is the wild alien spaceship, light mode is the clean alien command center.
+
+
+SECTION NAMING — KEEP IT SIMPLE:
+Keep all section titles simple, clear, and easy to understand. Do NOT use overly gimmicky alien-themed names for sections. For example: use "Music" not "Galactic Transmissions", use "Videos" not "Alien Broadcasts", use "About" not "Origin Story from Planet X", use "Gallery" not "Abduction Files". The alien theme should come through in the design and visuals, NOT in confusing section labels.
+
+PAGES & SECTIONS:
+1. Landing / Hero Section:
+
+Full-screen animated hero with a UFO tractor beam effect pulling down Big Vader's name/logo
+Animated starfield or nebula background with parallax scrolling
+Glowing slime green title "BIG VADER" with animated glow/pulse effect
+A tagline or catchphrase area
+CTA buttons (Listen Now, Watch Videos) with hover glow effects
+Optional: alien abduction-style intro animation on first load
+CRITICAL: The hero/landing section must feel FULL and visually rich — NO dead space. Fill the screen with layered animated elements: multiple floating UFOs at different sizes and depths, a dense animated starfield, nebula clouds or cosmic fog drifting across the background, floating alien orbs or particles, subtle grid lines or scan lines for a sci-fi cockpit feel. The "BIG VADER" text should be large and commanding. Add additional visual layers like a pulsing radar/sonar ring behind the title, small alien glyphs or symbols floating around, a slime-drip border or frame effect around the edges. Every part of the screen should have something happening — immersive and packed with visual energy.
+
+2. Music Section:
+
+Use Big Vader's REAL songs from Apple Music:
+
+"Chromazon" (2026) — https://music.apple.com/us/album/chromazon-single/1879854020
+"Checkmate" (2025) — https://music.apple.com/us/album/checkmate-single/1814907313
+"Court Fines" (2025) — https://music.apple.com/us/album/court-fines-single/1800049419
+"A&A" (2024) — https://music.apple.com/us/album/a-a-single/1784973016
+Full artist profile: https://music.apple.com/us/artist/bigvader/1784972640
+
+
+Each release should have its own card with cover art, title, release year, and a link to Apple Music
+Use Apple Music embed players if possible (via MusicKit JS or oEmbed), or link out to Apple Music for each track
+Also include Spotify link buttons if available (search for BigVader on Spotify)
+Album/single artwork displayed as floating holographic cards
+Slime drip animations between sections
+
+3. Videos Section:
+
+Embed Big Vader's REAL YouTube videos. His channel is: https://www.youtube.com/@BigVader333/videos
+Embed his most recent 3-4 videos using standard YouTube iframe embeds
+If you can't access the channel directly, search YouTube for "BigVader333" and embed the results for songs like "Chromazon", "Checkmate", "Court Fines", and "A&A"
+Video thumbnails displayed in a grid or carousel with alien-themed frames
+Hover effects that simulate a holographic flicker or glitch
+Support for easily adding/swapping more video embeds later
+
+4. Gallery / Photos Section:
+
+Pull real images from Big Vader's Instagram (@bigvader333), YouTube channel thumbnails, or Apple Music artwork to use as gallery images. For any spots where real media can't be pulled, use a clearly labeled placeholder that says "Replace with artist photo"
+Photo grid or masonry layout for press photos, behind-the-scenes, live shows
+Lightbox popup on click
+Photos should have slime green border glow or alien-scanner overlay effect on hover
+Support for easy image uploads/swapping
+
+5. About Section:
+
+Artist bio area with a large featured image (use a real image from his socials if accessible, otherwise a clearly marked placeholder)
+Text area for Big Vader's story and background
+Animated alien/UFO elements flanking the bio
+Stats or highlights (streams, features, shows, etc.) displayed as futuristic data readouts
+Write a short placeholder bio in an alien-invasion tone (e.g., "Touched down from the far reaches of the galaxy...")
+
+6. Tour / Events Section:
+
+Upcoming shows listed with date, venue, city, and ticket links
+Clean, simple layout — easy to read
+"No upcoming shows" fallback state
+
+7. Contact / Connect Section:
+
+Booking inquiry form (name, email, subject, message)
+Social media links with neon-glow icon buttons:
+
+Instagram: https://www.instagram.com/bigvader333/
+YouTube: https://www.youtube.com/@BigVader333
+Apple Music: https://music.apple.com/us/artist/bigvader/1784972640
+
+
+Email for business inquiries
+
+
+INTERACTIVE & ANIMATION REQUIREMENTS:
+
+Parallax scrolling effects on background elements (stars, UFOs, orbs)
+Cursor trail effect (slime green particle trail or alien orb following cursor)
+Scroll-triggered animations (elements slide/fade/beam in as user scrolls)
+Hover effects on all buttons and cards (glow, scale, glitch)
+At least one section with a subtle animated background (floating alien ships, twinkling stars, or pulsing nebula)
+Smooth page transitions
+Loading screen with alien/UFO animation (optional but cool)
+
+
+TECH & DEPLOYMENT REQUIREMENTS:
+
+Use React (Vite preferred) or vanilla HTML/CSS/JS
+Must be Netlify-ready: include a netlify.toml config file with proper build command and publish directory
+If using React/Vite, set build command to npm run build and publish directory to dist
+If single-page app with client-side routing, include _redirects file in the public folder with /* /index.html 200
+Fully responsive (mobile-first)
+Fast loading — optimize images, lazy load media embeds
+Clean, maintainable code so the artist's team can update content easily
+SEO-friendly with proper meta tags, Open Graph tags for social sharing
+
+
+Make it loud, make it alien, make it slime green, and make it impossible to forget.
