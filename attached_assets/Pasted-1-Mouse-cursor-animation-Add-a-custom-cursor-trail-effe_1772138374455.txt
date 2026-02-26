@@ -1,0 +1,26 @@
+1. Mouse cursor animation:
+Add a custom cursor trail effect that follows the mouse everywhere on the site. Make it something cool and on-theme — a slime green particle trail that fades out behind the cursor, or small glowing alien orbs that float and dissipate as the mouse moves, or a UFO tractor beam light cone that follows the cursor. Whatever you choose, make sure it's smooth, performant, and doesn't lag. It should feel fluid and satisfying to move the mouse around. Disable it on mobile/touch devices.
+2. Remove the Tour section:
+Delete the Tour / Events section entirely from the site. Remove it from the page and from any navigation or anchor links that reference it.
+3. Add real filler images to the Gallery:
+The gallery needs real images, not broken placeholder links. Here are safe sources to pull from:
+
+Use Big Vader's YouTube channel banner and video thumbnails: https://www.youtube.com/@BigVader333
+Use his Apple Music artist artwork and album covers from: https://music.apple.com/us/artist/bigvader/1784972640
+Use the album art images for each of his singles (Chromazon, Checkmate, Court Fines, A&A) — these are publicly available through the Apple Music links already on the site
+If you embed YouTube videos on the site, you can also grab their thumbnails using the standard YouTube thumbnail URL format: https://img.youtube.com/vi/[VIDEO_ID]/maxresdefault.jpg or hqdefault.jpg
+IMPORTANT: Test every single image link to make sure none are broken. If an image 404s or fails to load, remove it or replace it with a working one. No broken images anywhere on the site.
+
+4. More animations across the entire site:
+The site looks good but needs more movement and life. Add more animations throughout — here are specific ideas:
+
+Section transitions: When scrolling into each new section, animate elements in with more dramatic entrances — slide up from below, fade in with scale, beam down from above like a tractor beam, glitch into view, etc. Stagger the animations so elements don't all appear at once.
+Floating/drifting elements: Add subtle floating UFOs, alien orbs, or stars that slowly drift across the background in multiple sections, not just the hero. These should be at low opacity so they don't distract from content but add depth and movement.
+Card hover animations: When hovering over music cards, video cards, or gallery images, add more pronounced effects — slight 3D tilt/parallax, holographic shimmer, glitch flicker, or a green scan line that sweeps across the card.
+Text animations: Important headings or stats should have subtle animations — a slow glow pulse, a typewriter/decode effect on first appearance, or a brief glitch effect when they scroll into view.
+Background movement: Add slowly moving nebula clouds, drifting star particles, or a subtle aurora/northern-lights-style wave of green light that moves across sections in the background.
+Slime drip animations: Add animated slime drips between sections or along edges that slowly ooze and loop.
+Parallax depth: Make background layers scroll at different speeds so the site feels like it has real depth as you scroll through it.
+Button micro-interactions: Buttons should have more satisfying hover states — glow intensifies, slight bounce or shake, alien symbols briefly flash, etc.
+
+Keep all animations smooth and GPU-accelerated (use transform and opacity, avoid animating layout properties). Everything should feel polished, not janky. Performance matters — don't tank the frame rate.
