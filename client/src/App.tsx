@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/navbar";
+import CursorTrail from "@/components/cursor-trail";
 import Home from "@/pages/home";
 import NotFound from "@/pages/not-found";
 
@@ -24,6 +25,7 @@ function App() {
         <ThemeProvider>
           <Navbar />
           <Router />
+          <CursorTrail />
           <Toaster />
         </ThemeProvider>
       </TooltipProvider>
