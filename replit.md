@@ -5,13 +5,14 @@ Fully responsive, visually immersive alien-themed artist website for rapper Big 
 
 ## Tech Stack
 - **Frontend**: React + Vite + TypeScript
-- **Backend**: Express.js
+- **Backend**: Express.js (dev), Netlify Functions (production)
 - **Styling**: Tailwind CSS + shadcn/ui components
 - **Animations**: Framer Motion + CSS keyframes + canvas-based effects
 - **Fonts**: Orbitron (display), Space Grotesk (body)
 - **Routing**: Wouter
 - **State/Data**: TanStack React Query, react-hook-form + zod
 - **Icons**: lucide-react, react-icons/si
+- **Deployment**: Netlify (static files + serverless functions)
 
 ## Structure
 ```
@@ -31,11 +32,24 @@ client/src/
 │   └── theme-provider.tsx      # Dark/light theme context
 ├── index.css                   # Theme vars, glow effects, scan-lines, card effects, aurora bg
 server/
-├── routes.ts                   # POST /api/contact endpoint
+├── routes.ts                   # POST /api/contact endpoint (Express, dev mode)
 ├── storage.ts                  # MemStorage for contact submissions
 shared/
-└── schema.ts                   # Drizzle schema + Zod validation
+└── schema.ts                   # Zod validation schemas
+netlify/
+└── functions/
+    └── contact.ts              # Netlify serverless function for contact form (production)
+netlify.toml                    # Netlify build config, redirects, SPA routing
 ```
+
+## Deployment (Netlify)
+- **Build command**: `npm run build`
+- **Publish directory**: `dist/public`
+- **SPA routing**: `/*` → `/index.html` (200 redirect)
+- **API proxy**: `/api/contact` → `/.netlify/functions/contact` (200 redirect)
+- **Node version**: 20
+- The Vite build outputs static frontend to `dist/public/`
+- Contact form is handled by a Netlify serverless function with Zod validation
 
 ## Design System
 - **Dark mode** (default): `#0a0015` bg, `#39FF14` neon slime green primary
@@ -60,5 +74,5 @@ shared/
 - Staggered section entrance animations via framer-motion
 - Animated slime drip dividers (SVG with SMIL animations)
 - Aurora gradient background across sections
-- Lightbox gallery with prev/next navigation
+- Lightbox gallery with prev/next navigation + keyboard support
 - Contact form with Zod validation + API backend
